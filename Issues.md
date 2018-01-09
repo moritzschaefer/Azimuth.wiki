@@ -1,0 +1,2 @@
+I've been testing your fork with the original, and found one case where the score differs: 
+for this sequence 'TTTCACATTAGCAGTAGTATCATGAGGAAA' your fork returns 0.680130720776 where Azimuth scores it with 0.64
